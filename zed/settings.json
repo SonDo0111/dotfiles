@@ -11,20 +11,28 @@
     // 1. CORE & SYSTEM (WSL, Telemetry, Autosave)
     // =========================================================
 
+    "disable_ai": false,
     "agent_servers": {
-        "gemini": {
-            "type": "registry"
-        },
-        "github-copilot-cli": {
+        "antigravity-acp": {
+            "default_config_options": {
+                "thought_level": "high",
+                "mode": "auto",
+                "thinking_level": "high",
+                "model": "gemini-4-hydrogen",
+            },
             "type": "registry",
         },
-        "cursor": {
+        "github-copilot-cli": {
             "type": "registry",
         },
         "codex-acp": {
             "type": "registry",
         },
         "claude-acp": {
+            "default_config_options": {
+                "model": "opus",
+                "ultracode": true,
+            },
             "type": "registry",
         },
     },
@@ -102,6 +110,7 @@
     "tab_size": 4,
     "hard_tabs": false, // Use spaces for C/C++ standard compliance
     "colorize_brackets": true,
+    "ensure_final_newline_on_save": true,
 
     // =========================================================
     // 4. TERMINAL & GIT
@@ -206,6 +215,13 @@
         "allow_data_collection": "no",
     },
     "agent": {
+        "default_profile": "write",
+        "default_model": {
+            "provider": "google",
+            "model": "gemini-4-neon",
+            "enable_thinking": true,
+            "effort": "high",
+        },
         "threads_sidebar": {
             "position": "right",
         },
