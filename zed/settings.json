@@ -15,10 +15,10 @@
     "agent_servers": {
         "antigravity-acp": {
             "default_config_options": {
-                "thought_level": "high",
+                "thought_level": "xhigh",
                 "mode": "auto",
                 "thinking_level": "high",
-                "model": "gemini-4-hydrogen",
+                "model": "claude-sonnet-5-5",
             },
             "type": "registry",
         },
@@ -185,6 +185,7 @@
             },
         },
     },
+
     "languages": {
         "Python": {
             "format_on_save": "on",
@@ -200,6 +201,14 @@
         "LaTeX": {
             "language_servers": ["texlab"],
             "soft_wrap": "editor_width",
+        },
+        "YAML": {
+            "tab_size": 2,
+            "hard_tabs": false,
+        },
+        "Docker Compose": {
+            "tab_size": 2,
+            "hard_tabs": false,
         },
     },
     "file_types": {
